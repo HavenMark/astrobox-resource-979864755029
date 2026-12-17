@@ -1,0 +1,59 @@
+{
+  "item": {
+    "id": "979864755029",
+    "restype": "watchface",
+    "name": "LUMEN 天色",
+    "description": "一款随天气和时间变化的动态表盘。\n\n\n45 种天色组合：支持晴、多云、阴、小/中/大雨、雷暴、雪、雾霾 9 种天气，搭配清晨、上午、下午、黄昏、夜晚 5 个时段，背景色调和光影会随时间流转自动切换，晴天入夜后自动切为深蓝星空与弯月。\n \n实时气象动效：晴天飘浮光斑、三档不同流速和密度的斜雨、雷暴闪电、雪花与雾气漫移，抬腕可见。\n \n直观信息排布：大号时间搭配当前气温、今日温差区间条、湿度和空气质量（AQI），核心信息一眼读完。\n \n适配机型：REDMI Watch 6、小米手环 9 Pro / 10 Pro、小米手环 9 / 10 / 11。\n\n手表连接小米运动健康以更新天气数据。",
+    "preview": [
+      "media/04_动态展示_天气动效.webp",
+      "media/03_详情图_五时段流转.webp",
+      "media/07_详情图_界面参数解析.webp",
+      "media/06_详情图_型号适配.webp",
+      "media/05_详情图_45态全览.webp"
+    ],
+    "icon": "media/00_图标_1x1.webp",
+    "cover": "media/01_主图_封面_大表盘.webp",
+    "author": [
+      {
+        "name": "HavenMark",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/LUMEN-Skyhue-Watch6.face",
+      "versionCode": 65536
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/LUMEN-Skyhue-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/LUMEN-Skyhue-Band10Pro.face",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/LUMEN-Skyhue-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/LUMEN-Skyhue-Band9.face",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/LUMEN-Skyhue-Band9Pro.face",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
